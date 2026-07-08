@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration scan="true" scanPeriod="60 seconds">
+    <!-- 引用 common 提供的共享片段(TRACE 链路织入) -->
+    <include resource="fins-cloud-logback-base.xml"/>
+
+    <root level="info">
+        <appender-ref ref="FINS_CONSOLE"/>
+    </root>
+</configuration>

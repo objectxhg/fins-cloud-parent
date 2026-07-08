@@ -1,0 +1,15 @@
+com\fins\cloud\common\exception\BusinessException.class
+com\fins\cloud\common\base\BaseVO.class
+com\fins\cloud\common\constant\CommonConstants.class
+com\fins\cloud\common\context\UserContextHolder.class
+com\fins\cloud\common\api\Result.class
+com\fins\cloud\common\base\BaseDTO.class
+com\fins\cloud\common\base\PageDTO.class
+com\fins\cloud\common\config\RedisConfig.class
+com\fins\cloud\common\api\ResultCode.class
+com\fins\cloud\common\web\UserContextWebMvcConfigurer.class
+com\fins\cloud\common\exception\GlobalExceptionHandler.class
+com\fins\cloud\common\web\TraceIdResponseBodyAdvice.class
+com\fins\cloud\common\context\UserContext.class
+com\fins\cloud\common\web\UserContextInterceptor.class
+com\fins\cloud\common\config\FinsCommonAutoConfiguration.class

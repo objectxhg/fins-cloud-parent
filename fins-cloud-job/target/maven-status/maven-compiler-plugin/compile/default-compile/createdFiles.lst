@@ -1,0 +1,3 @@
+com\fins\cloud\job\config\XxlJobConfig.class
+com\fins\cloud\job\FinsJobApplication.class
+com\fins\cloud\job\handler\SampleJobHandler.class

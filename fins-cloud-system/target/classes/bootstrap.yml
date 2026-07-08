@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: fins-cloud-system
+  cloud:
+    nacos:
+      discovery:
+        server-addr: 121.43.158.136
+        namespace: fins-cloud
+      config:
+        server-addr: 121.43.158.136
+        namespace: fins-cloud
+        file-extension: yaml
+        shared-configs:
+          - data-id: fins-cloud-common.yaml
+            refresh: true

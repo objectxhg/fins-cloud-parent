@@ -1,0 +1,56 @@
+server:
+  port: 9000
+
+spring:
+  redis:
+    host: ${REDIS_HOST:127.0.0.1}
+    port: ${REDIS_PORT:6379}
+    password: ${REDIS_PASSWORD:}
+    database: 0
+    lettuce:
+      pool:
+        max-active: 16
+        max-idle: 8
+        min-idle: 2
+  cloud:
+    gateway:
+      # 动态路由:服务发现自动生成 lb 路由,亦可在此静态声明
+      discovery:
+        locator:
+          enabled: false
+      routes:
+        - id: fins-cloud-system
+          uri: lb://fins-cloud-system
+          predicates:
+            - Path=/system/**
+          filters:
+            - StripPrefix=1
+        - id: fins-cloud-job
+          uri: lb://fins-cloud-job
+          predicates:
+            - Path=/job/**
+          filters:
+            - StripPrefix=1
+
+# Sa-Token 配置
+sa-token:
+  token-name: Authorization
+  timeout: 2592000
+  active-timeout: -1
+  is-concurrent: true
+  is-share: true
+  is-read-cookie: false
+  is-read-header: true
+  token-style: uuid
+  is-log: false
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,gateway
+
+logging:
+  level:
+    com.fins.cloud: info
+    org.springframework.cloud.gateway: info

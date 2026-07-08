@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: ${SPRING_APPLICATION_NAME:fins-cloud-job}
+  cloud:
+    nacos:
+      discovery:
+        server-addr: ${NACOS_SERVER_ADDR:${NACOS_SERVER:121.43.158.136:8848}}
+        namespace: ${NACOS_NAMESPACE:fins-cloud}
+        username: ${NACOS_USERNAME:nacos}
+        password: ${NACOS_PASSWORD:nacos}
+      config:
+        server-addr: ${NACOS_SERVER_ADDR:${NACOS_SERVER:121.43.158.136:8848}}
+        namespace: ${NACOS_NAMESPACE:fins-cloud}
+        username: ${NACOS_USERNAME:nacos}
+        password: ${NACOS_PASSWORD:nacos}
+        file-extension: yaml
+        shared-configs:
+          - data-id: fins-cloud-common.yaml
+            refresh: true

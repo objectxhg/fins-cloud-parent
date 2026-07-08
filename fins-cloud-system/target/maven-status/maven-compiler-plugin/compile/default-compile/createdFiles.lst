@@ -1,0 +1,8 @@
+com\fins\cloud\system\entity\SysUser.class
+com\fins\cloud\system\service\impl\SysUserServiceImpl.class
+com\fins\cloud\system\config\MybatisPlusConfig$1.class
+com\fins\cloud\system\controller\SysUserController.class
+com\fins\cloud\system\mapper\SysUserMapper.class
+com\fins\cloud\system\config\MybatisPlusConfig.class
+com\fins\cloud\system\FinsSystemApplication.class
+com\fins\cloud\system\service\SysUserService.class

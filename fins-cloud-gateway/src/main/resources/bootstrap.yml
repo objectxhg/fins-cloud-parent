@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: fins-cloud-gateway
+  cloud:
+    nacos:
+      # 注册中心与配置中心地址,占位便于接入真实环境
+      discovery:
+        server-addr: ${NACOS_SERVER:127.0.0.1:8848}
+        namespace: ${NACOS_NAMESPACE:}
+      config:
+        server-addr: ${NACOS_SERVER:127.0.0.1:8848}
+        namespace: ${NACOS_NAMESPACE:}
+        file-extension: yaml
+        # 共享配置:所有服务公共配置
+        shared-configs:
+          - data-id: fins-cloud-common.yaml
+            refresh: true

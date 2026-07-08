@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    fins-cloud 共享 Logback 基础片段(SPEC §4)。
+    各服务在自身 logback-spring.xml 中通过 <include resource="fins-cloud-logback-base.xml"/> 引用,
+    链路 traceId/spanId 由 Sleuth MDC 织入。
+-->
+<included>
+    <conversionRule conversionWord="clr"
+                    converterClass="org.springframework.boot.logging.logback.ColorConverter"/>
+    <conversionRule conversionWord="wex"
+                    converterClass="org.springframework.boot.logging.logback.WhitespaceThrowableProxyConverter"/>
+
+    <property name="FINS_LOG_PATTERN"
+              value="%clr(%d{yyyy-MM-dd HH:mm:ss.SSS}){faint} %clr([%thread]){faint} %clr([%X{traceId:-},%X{spanId:-}]){cyan} %clr(%-5level) %clr(%logger{36}){cyan} - %msg%n"/>
+
+    <appender name="FINS_CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>${FINS_LOG_PATTERN}</pattern>
+            <charset>UTF-8</charset>
+        </encoder>
+    </appender>
+</included>
