@@ -1,0 +1,9 @@
+2026-07-08 15:08:39 [com.xxl.job.core.thread.JobThread#run]-[133]-[xxl-job, JobThread-5-1783494519160] <br>----------- xxl-job job execute start -----------<br>----------- Param:
+2026-07-08 15:08:39 [com.fins.cloud.job.config.demo.xxljobDemo#demoJobHandler]-[17]-[xxl-job, JobThread-5-1783494519160] XXL-JOB, Hello World.
+2026-07-08 15:08:39 [com.fins.cloud.job.config.demo.xxljobDemo#demoJobHandler]-[19]-[xxl-job, JobThread-5-1783494519160] beat at:0
+2026-07-08 15:08:41 [com.fins.cloud.job.config.demo.xxljobDemo#demoJobHandler]-[19]-[xxl-job, JobThread-5-1783494519160] beat at:1
+2026-07-08 15:08:43 [com.fins.cloud.job.config.demo.xxljobDemo#demoJobHandler]-[19]-[xxl-job, JobThread-5-1783494519160] beat at:2
+2026-07-08 15:08:45 [com.fins.cloud.job.config.demo.xxljobDemo#demoJobHandler]-[19]-[xxl-job, JobThread-5-1783494519160] beat at:3
+2026-07-08 15:08:47 [com.fins.cloud.job.config.demo.xxljobDemo#demoJobHandler]-[19]-[xxl-job, JobThread-5-1783494519160] beat at:4
+2026-07-08 15:08:49 [com.xxl.job.core.thread.JobThread#run]-[179]-[xxl-job, JobThread-5-1783494519160] <br>----------- xxl-job job execute end(finish) -----------<br>----------- Result: handleCode=200, handleMsg = null
+2026-07-08 15:08:49 [com.xxl.job.core.thread.TriggerCallbackThread#callbackLog]-[197]-[xxl-job, executor TriggerCallbackThread] <br>----------- xxl-job job callback finish.
